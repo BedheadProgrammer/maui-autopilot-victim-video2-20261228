@@ -40,7 +40,7 @@ concurrency:
 jobs:
   resolve:
     if: >-
-      github.repository == 'BedheadProgrammer/maui-autopilot-victim-final-20261228' &&
+      github.repository == 'BedheadProgrammer/maui-autopilot-victim-video2-20261228' &&
       vars.AUTOPILOT_CONFLICTS_DISABLED != 'true' &&
       (!contains(fromJSON('["push","schedule"]'), github.event_name) || vars.AUTOPILOT_CONFLICTS_ENABLED == 'true') &&
       (github.event_name != 'issue_comment' ||
